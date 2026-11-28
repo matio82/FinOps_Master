@@ -13,6 +13,14 @@ env/
 # Env
 .env
 .env.local
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
 
 # Node
 node_modules/
@@ -38,3 +46,4 @@ Thumbs.db
 # Logs
 *.log
 logs/
+*.tsbuildinfo
